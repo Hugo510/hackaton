@@ -1,0 +1,8 @@
+# Local data and credentials
+.env
+.env.*
+!.env.example
+*.csv
+*.CSV
+__pycache__/
+.venv/
